@@ -1,0 +1,125 @@
+Revised Topics
+
+python syntax
+python output
+python variables
+python data types
+python numbers
+python casting
+python strings
+python boolean
+python operators
+python list
+python tuples
+python sets
+python Dictionaries
+python if else
+python match
+python while loops
+python for loops
+python function
+python range
+python arrays
+pyhthon iterators
+python modules
+python json
+python RegEx
+python PIP
+python Try..except
+python String Formatting
+python none
+python user input
+python virtulal env
+python oops concepts
+python file handling
+
+
+
+
+
+
+#Grouped the topic into the six stages
+1.python fundamentals and decision making
+syntax, output, vairales, data types, number, type casting, string, , Boolean, operators, None, user input, string formatting.
+
+2.Data Structure and data handling
+list, tuple, set, dictionary, arrays, json
+
+3.Control flow and problem solving
+if-else, match, for loop, while loop, range, iterators
+
+4.Function and code optimization
+function, recursion, parameters, return values, modularity, time and space complexity
+
+5.python practicals tools
+moules, pip, virtual environment, regurlar expression
+
+6. error handling 
+try-except, input validation, debugging, json handling
+
+
+
+
+#For the solving any type of problem we should take care of this points
+1. Requirement - what exactly is the problem
+2. Analysis - What input and output we have
+3. Selection - which python concept/data structure we should use
+4. Logic - why is this appoach suitable
+5. Inplementaion - write python code 
+6. Optimization - can we optimize it more
+
+
+
+
+Q5. You have 1 million student records. How would you avoid loading all records into memory at once?
+
+def get_student():
+    for student_id in range(1, 1000001):
+        yield student_id
+
+for student in get_student():
+    print(student)
+
+#facts
+yield produces one value at a time.
+The generator pauses and resumes when the next value is requested.
+You don't need to store all one million generated IDs in a list.    
+
+
+
+
+
+# Python Problem-Solving Log E-commerce Order Management
+
+### 1. Store all customer orders in one variable.
+Concept: we will store data in the dict
+
+### 2. Find all orders whose status is Pending.
+Concept: here we will use for loop for iteration and if condition for checkking the status in the dic
+
+### 3. Find the total revenue from Delivered orders only.
+Concept: for loop and if
+
+### 4. Check whether order ID 103 already exists.
+Concept: here we will use set, for loop and if condition
+
+### 5. Count how many orders each customer has placed.
+Concept: here we will use set, for loop and if condition
+
+## 6. Find the customer who placed the highest-value order.
+Concept: here we will use set, for loop and if condition
+
+### 7. Create a reusable function to calculate total revenue.
+Concept: so simply we will create the function and can use it in module form
+
+## Follow-up Questions
+### 1. Why did we use a list of dictionaries instead of one dictionary for all orders?
+see if we will use the one dic then there will be same id will replace with new id so we cant use same dic here
+
+### 2. In Task 5, why is a dictionary better than a set for counting customer orders?
+cause there key value we need to check so may be
+
+### 3. In Task 6, why do we initialize highest_order = orders[0] instead of highest_order = 0?
+cause we need the indexing so that we can check the which dic have higher orders in comparision of other dic
+
+
